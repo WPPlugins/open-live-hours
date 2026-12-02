@@ -1,0 +1,31 @@
+{
+  "translation-revision-date": "",
+  "generator": "scripts/wordpress/build-translations.py",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "lang": "he_IL",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Go to Settings > OPEN": ["למסך ההגדרות"],
+      "Business": ["עסק"],
+      "OPEN hours": ["שעות פתיחה חיות"],
+      "Connect a business in Settings > OPEN first.": ["חברו קודם עסק במסך ההגדרות של התוסף."],
+      "Pick a business": ["בחרו עסק"],
+      "Language": ["שפה"],
+      "Site language": ["שפת האתר"],
+      "Hebrew": ["עברית"],
+      "English": ["אנגלית"],
+      "The week": ["השבוע"],
+      "Whole week": ["כל השבוע"],
+      "Week on tap": ["השבוע בלחיצה"],
+      "This business is no longer connected. Pick a business.": [
+        "העסק הזה כבר לא מחובר. בחרו עסק."
+      ],
+      "Live hours of %s": ["השעות החיות של %s"],
+      "The live hours show on the published page.": ["השעות החיות יופיעו בעמוד אחרי הפרסום."]
+    }
+  }
+}

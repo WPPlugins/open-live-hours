@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "open-live-hours/hours",
+  "version": "1.0.0",
+  "title": "OPEN hours",
+  "category": "widgets",
+  "icon": "clock",
+  "description": "Your business's live opening hours from OPEN: open right now, and until when.",
+  "keywords": ["hours", "open", "opening hours"],
+  "textdomain": "open-live-hours",
+  "attributes": {
+    "business": {
+      "type": "string",
+      "default": ""
+    },
+    "lang": {
+      "type": "string",
+      "enum": ["site", "he", "en"],
+      "default": "site"
+    },
+    "week": {
+      "type": "string",
+      "enum": ["open", "fold"],
+      "default": "open"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./editor.js"
+}

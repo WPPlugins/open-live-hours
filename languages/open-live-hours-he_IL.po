@@ -1,0 +1,200 @@
+# Hebrew for OPEN - Live Opening Hours (open-live-hours).
+# DRAFT: every string waits for the founder's approval on a rendered capture.
+# Hebrew speaks to the owner in the plural (you = אתם). No Latin word sits
+# inside a Hebrew sentence: OPEN and addresses are left out or put at the end.
+# Build the .mo and the editor's JSON with scripts/wordpress/build-translations.py.
+# This file is distributed under the same licence as the plugin (GPLv2 or later).
+msgid ""
+msgstr ""
+"Project-Id-Version: open-live-hours 1.0.0\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: open-live-hours\n"
+
+#. Plugin Name of the plugin
+#: open-live-hours.php
+msgid "OPEN - Live Opening Hours"
+msgstr "שעות פתיחה חיות - OPEN"
+
+#. Description of the plugin
+#: open-live-hours.php
+msgid "Shows your business's live opening hours from OPEN on your site: open right now, and until when. Add the OPEN hours block or the [openlh_hours] shortcode."
+msgstr "מציג באתר שלכם את שעות הפתיחה החיות של העסק: אם הוא פתוח עכשיו, ועד מתי. מוסיפים את הבלוק \"שעות פתיחה חיות\" או את הקוד המקוצר."
+
+#: block.json
+msgctxt "block title"
+msgid "OPEN hours"
+msgstr "שעות פתיחה חיות"
+
+#: block.json
+msgctxt "block description"
+msgid "Your business's live opening hours from OPEN: open right now, and until when."
+msgstr "שעות הפתיחה החיות של העסק שלכם: אם הוא פתוח עכשיו, ועד מתי."
+
+#: block.json
+msgctxt "block keyword"
+msgid "hours"
+msgstr "שעות"
+
+#: block.json
+msgctxt "block keyword"
+msgid "open"
+msgstr "פתוח"
+
+#: block.json
+msgctxt "block keyword"
+msgid "opening hours"
+msgstr "שעות פתיחה"
+
+#: includes/connect.php includes/settings.php
+msgid "You are not allowed to do this."
+msgstr "אין לכם הרשאה לעשות את זה."
+
+#: includes/settings.php
+msgid "Settings"
+msgstr "הגדרות"
+
+#: includes/settings.php
+msgid "OPEN is installed. Connect your business to show its live opening hours on your site."
+msgstr "התוסף הותקן. חברו את העסק שלכם כדי להציג באתר את שעות הפתיחה החיות שלו."
+
+#: includes/settings.php blocks/hours/editor.js
+msgid "Go to Settings > OPEN"
+msgstr "למסך ההגדרות"
+
+#: includes/settings.php
+msgid "Dismiss"
+msgstr "הסתרה"
+
+#. translators: %s: the business name
+#: includes/settings.php
+msgid "Connected: %s"
+msgstr "מחובר: %s"
+
+#: includes/settings.php
+msgid "The connection was not completed. Please press the connect button again."
+msgstr "החיבור לא הושלם. לחצו שוב על כפתור החיבור."
+
+#: includes/settings.php
+msgid "Disconnected. The hours of that business no longer show on your site (if your site uses a page cache, clear it)."
+msgstr "החיבור נותק. השעות של העסק הזה כבר לא מוצגות באתר שלכם (אם האתר שלכם שומר עותק של הדפים במטמון, נקו אותו)."
+
+#: includes/settings.php
+msgid "Saved."
+msgstr "נשמר."
+
+#: includes/settings.php
+msgid "OPEN shows your business's live opening hours on your site: open right now, and until when."
+msgstr "התוסף מציג באתר שלכם את שעות הפתיחה החיות של העסק: אם הוא פתוח עכשיו, ועד מתי."
+
+#: includes/settings.php
+msgid "It is best to sign up to OPEN first, then come back here and connect."
+msgstr "כדאי להירשם קודם כבעלי עסק, ואז לחזור לכאן ולהתחבר."
+
+#: includes/settings.php
+msgid "Sign up to OPEN"
+msgstr "להרשמה"
+
+#: includes/settings.php
+msgid "Connected businesses"
+msgstr "עסקים מחוברים"
+
+#: includes/settings.php blocks/hours/editor.js
+msgid "Business"
+msgstr "עסק"
+
+#: includes/settings.php
+msgid "Shortcode"
+msgstr "קוד מקוצר"
+
+#: includes/settings.php
+msgid "Actions"
+msgstr "פעולות"
+
+#: includes/settings.php
+msgid "Disconnect"
+msgstr "ניתוק"
+
+#: includes/settings.php
+msgid "To show the hours, add the \"OPEN hours\" block to a page, or paste the shortcode."
+msgstr "כדי להציג את השעות, הוסיפו לעמוד את הבלוק \"שעות פתיחה חיות\", או הדביקו את הקוד המקוצר."
+
+#: includes/settings.php
+msgid "Add another business"
+msgstr "הוספת עסק נוסף"
+
+#: includes/settings.php
+msgid "Connect with OPEN"
+msgstr "חיבור לחשבון"
+
+#: includes/settings.php
+msgid "Pressing it takes you to openow.app and sends this site's address, the address of this settings page and random connection codes. No personal data."
+msgstr "הלחיצה מעבירה אתכם לאתר שלנו, ושולחת את כתובת האתר הזה, את כתובת מסך ההגדרות הזה וקודי חיבור אקראיים. בלי מידע אישי."
+
+#: includes/settings.php
+msgid "Credit link"
+msgstr "קישור קטן מתחת לשעות"
+
+#: includes/settings.php
+msgid "Show a small \"live via OPEN\" link under the hours, to your business page on OPEN"
+msgstr "להציג מתחת לשעות קישור קטן ומעומעם לדף העסק שלכם"
+
+#: includes/settings.php
+msgid "Save"
+msgstr "שמירה"
+
+#: blocks/hours/editor.js
+msgid "OPEN hours"
+msgstr "שעות פתיחה חיות"
+
+#: blocks/hours/editor.js
+msgid "Connect a business in Settings > OPEN first."
+msgstr "חברו קודם עסק במסך ההגדרות של התוסף."
+
+#: blocks/hours/editor.js
+msgid "Pick a business"
+msgstr "בחרו עסק"
+
+#: blocks/hours/editor.js
+msgid "Language"
+msgstr "שפה"
+
+#: blocks/hours/editor.js
+msgid "Site language"
+msgstr "שפת האתר"
+
+#: blocks/hours/editor.js
+msgid "Hebrew"
+msgstr "עברית"
+
+#: blocks/hours/editor.js
+msgid "English"
+msgstr "אנגלית"
+
+#: blocks/hours/editor.js
+msgid "The week"
+msgstr "השבוע"
+
+#: blocks/hours/editor.js
+msgid "Whole week"
+msgstr "כל השבוע"
+
+#: blocks/hours/editor.js
+msgid "Week on tap"
+msgstr "השבוע בלחיצה"
+
+#: blocks/hours/editor.js
+msgid "This business is no longer connected. Pick a business."
+msgstr "העסק הזה כבר לא מחובר. בחרו עסק."
+
+#. translators: %s: the business name
+#: blocks/hours/editor.js
+msgid "Live hours of %s"
+msgstr "השעות החיות של %s"
+
+#: blocks/hours/editor.js
+msgid "The live hours show on the published page."
+msgstr "השעות החיות יופיעו בעמוד אחרי הפרסום."
